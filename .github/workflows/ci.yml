@@ -1,0 +1,35 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.23.x"
+      - name: Vet and unit tests (handshake, cookies, replay window, SOCKS5)
+        run: |
+          go vet ./...
+          go test ./...
+      - name: Build nwg, nsocks, hsflood, and wireguard-go as a reference
+        run: |
+          mkdir -p $HOME/nwg-bin
+          go build -o $HOME/nwg-bin/ ./cmd/...
+          GOBIN=$HOME/nwg-bin go install golang.zx2c4.com/wireguard@v0.0.0-20250521234502-f333402bd9cb
+      - name: Install kernel WireGuard tools and iperf3
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq wireguard-tools iperf3
+          sudo modprobe wireguard
+      - name: Interop tests (root, network namespaces) vs kernel WireGuard and wireguard-go
+        run: sudo -E env NWG_BIN=$HOME/nwg-bin WGGO=$HOME/nwg-bin/wireguard python3 -W ignore -m unittest -v tests.test_interop
+      - name: Quick benchmarks (1 rep; numbers in the job artifact)
+        run: |
+          cd bench
+          sudo -E env NWG_BIN=$HOME/nwg-bin WGGO=$HOME/nwg-bin/wireguard python3 throughput.py 1 3
+          sudo -E env NWG_BIN=$HOME/nwg-bin WGGO=$HOME/nwg-bin/wireguard python3 mtu.py 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ci-results
+          path: results/

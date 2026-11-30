@@ -1,0 +1,314 @@
+{
+ "nano-wg default: checks before 2 queues, recvmmsg": [
+  {
+   "took": null,
+   "flood_rate": 231036.96,
+   "cpu": 1.6696,
+   "vm_busy": 3.404124974474168,
+   "dh": 6.28,
+   "cookies": 89667.2,
+   "qdrop": 136305.4,
+   "sockdrop": 5058.28
+  },
+  {
+   "took": 15.355643272399902,
+   "flood_rate": 248914.92,
+   "cpu": 1.7247999999999999,
+   "vm_busy": 3.4911230597544893,
+   "dh": 5.36,
+   "cookies": 95539.96,
+   "qdrop": 150047.32,
+   "sockdrop": 3322.44
+  },
+  {
+   "took": 10.191998720169067,
+   "flood_rate": 239127.72,
+   "cpu": 1.7152,
+   "vm_busy": 3.441233534157051,
+   "dh": 5.32,
+   "cookies": 91967.8,
+   "qdrop": 142253.84,
+   "sockdrop": 4900.88
+  },
+  {
+   "took": 5.08193302154541,
+   "flood_rate": 259344.92,
+   "cpu": 1.7475999999999998,
+   "vm_busy": 3.5627334208135664,
+   "dh": 6.28,
+   "cookies": 98056.72,
+   "qdrop": 159217.76,
+   "sockdrop": 2064.24
+  },
+  {
+   "took": 18.839670658111572,
+   "flood_rate": 259584.84,
+   "cpu": 1.774,
+   "vm_busy": 3.5352311730264487,
+   "dh": 5.36,
+   "cookies": 97845.32,
+   "qdrop": 159769.76,
+   "sockdrop": 1964.6
+  }
+ ],
+ "nano-wg: checks before 2 queues, one recvfrom per datagram": [
+  {
+   "took": 8.035210132598877,
+   "flood_rate": 257562.88,
+   "cpu": 1.6543999999999999,
+   "vm_busy": 3.421435152011465,
+   "dh": 5.32,
+   "cookies": 85805.64,
+   "qdrop": 81914.72,
+   "sockdrop": 89837.32
+  },
+  {
+   "took": 3.1406328678131104,
+   "flood_rate": 271185.96,
+   "cpu": 1.666,
+   "vm_busy": 3.5198211018499697,
+   "dh": 5.32,
+   "cookies": 88337.44,
+   "qdrop": 89181.32,
+   "sockdrop": 93661.96
+  },
+  {
+   "took": 5.238229513168335,
+   "flood_rate": 273883.08,
+   "cpu": 1.6184,
+   "vm_busy": 3.4400327466230043,
+   "dh": 5.36,
+   "cookies": 89351.32,
+   "qdrop": 82449.92,
+   "sockdrop": 102076.56
+  },
+  {
+   "took": 15.544759273529053,
+   "flood_rate": 250238.0,
+   "cpu": 1.7268000000000001,
+   "vm_busy": 3.597389353457067,
+   "dh": 5.32,
+   "cookies": 82847.88,
+   "qdrop": 86674.72,
+   "sockdrop": 80713.04
+  },
+  {
+   "took": null,
+   "flood_rate": 287413.92,
+   "cpu": 1.7308000000000001,
+   "vm_busy": 3.5419073679943245,
+   "dh": 5.32,
+   "cookies": 93634.72,
+   "qdrop": 93924.68,
+   "sockdrop": 99849.4
+  }
+ ],
+ "nano-wg first design: checks after 1 queue": [
+  {
+   "took": 13.280266046524048,
+   "flood_rate": 257548.0,
+   "cpu": 1.5415999999999999,
+   "vm_busy": 3.3519278096800655,
+   "dh": 1.44,
+   "cookies": 81958.16,
+   "qdrop": 175588.56,
+   "sockdrop": 0.0
+  },
+  {
+   "took": null,
+   "flood_rate": 272177.68,
+   "cpu": 1.5692,
+   "vm_busy": 3.4069970247255568,
+   "dh": 0.08,
+   "cookies": 86184.92,
+   "qdrop": 185992.88,
+   "sockdrop": 0.0
+  },
+  {
+   "took": 18.191194772720337,
+   "flood_rate": 268035.24,
+   "cpu": 1.5604,
+   "vm_busy": 3.3691741618969746,
+   "dh": 3.36,
+   "cookies": 85908.2,
+   "qdrop": 182123.88,
+   "sockdrop": 0.0
+  },
+  {
+   "took": 18.278135061264038,
+   "flood_rate": 280787.6,
+   "cpu": 1.5888,
+   "vm_busy": 3.494881929664538,
+   "dh": 0.08,
+   "cookies": 87970.16,
+   "qdrop": 192817.56,
+   "sockdrop": 0.0
+  },
+  {
+   "took": null,
+   "flood_rate": 293000.16,
+   "cpu": 1.6716,
+   "vm_busy": 3.4641769839659022,
+   "dh": 0.04,
+   "cookies": 91619.12,
+   "qdrop": 201381.2,
+   "sockdrop": 0.0
+  }
+ ],
+ "nano-wg, cookies off": [
+  {
+   "took": null,
+   "flood_rate": 248110.44,
+   "cpu": 2.0956,
+   "vm_busy": 3.8813068238585275,
+   "dh": 10230.56,
+   "cookies": 0.0,
+   "qdrop": 169458.2,
+   "sockdrop": 68421.88
+  },
+  {
+   "took": null,
+   "flood_rate": 239236.12,
+   "cpu": 2.146,
+   "vm_busy": 3.9011459890383655,
+   "dh": 10208.56,
+   "cookies": 0.0,
+   "qdrop": 166796.4,
+   "sockdrop": 62231.36
+  },
+  {
+   "took": null,
+   "flood_rate": 251033.72,
+   "cpu": 2.138,
+   "vm_busy": 3.8893438529911117,
+   "dh": 10824.64,
+   "cookies": 0.0,
+   "qdrop": 176569.6,
+   "sockdrop": 63639.68
+  },
+  {
+   "took": null,
+   "flood_rate": 246213.92,
+   "cpu": 2.1204,
+   "vm_busy": 3.9166915794718484,
+   "dh": 10337.28,
+   "cookies": 0.0,
+   "qdrop": 169986.2,
+   "sockdrop": 65890.64
+  },
+  {
+   "took": null,
+   "flood_rate": 280605.0,
+   "cpu": 2.228,
+   "vm_busy": 3.9238588798086504,
+   "dh": 10974.76,
+   "cookies": 0.0,
+   "qdrop": 173450.4,
+   "sockdrop": 96180.04
+  }
+ ],
+ "kernel WireGuard": [
+  {
+   "took": 5.137381076812744,
+   "flood_rate": 93468.52,
+   "cpu": null,
+   "vm_busy": 2.7162203441604724,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 0.0
+  },
+  {
+   "took": 5.146974563598633,
+   "flood_rate": 88086.24,
+   "cpu": null,
+   "vm_busy": 2.7235342019543975,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 0.0
+  },
+  {
+   "took": 5.225134611129761,
+   "flood_rate": 97286.76,
+   "cpu": null,
+   "vm_busy": 2.7058703835588562,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 0.0
+  },
+  {
+   "took": 5.119146108627319,
+   "flood_rate": 97293.96,
+   "cpu": null,
+   "vm_busy": 2.766571777145181,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 0.0
+  },
+  {
+   "took": 5.083889484405518,
+   "flood_rate": 104603.76,
+   "cpu": null,
+   "vm_busy": 2.761663799210606,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 0.0
+  }
+ ],
+ "wireguard-go": [
+  {
+   "took": 15.271454811096191,
+   "flood_rate": 234501.28,
+   "cpu": 1.7775999999999998,
+   "vm_busy": 3.469781615033012,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 80.36
+  },
+  {
+   "took": 5.1716530323028564,
+   "flood_rate": 238018.16,
+   "cpu": 1.7544,
+   "vm_busy": 3.406745225518082,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 360.4
+  },
+  {
+   "took": 10.206377744674683,
+   "flood_rate": 233256.68,
+   "cpu": 1.7655999999999998,
+   "vm_busy": 3.5195001511639625,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 0.0
+  },
+  {
+   "took": 15.324326753616333,
+   "flood_rate": 255537.08,
+   "cpu": 1.7848,
+   "vm_busy": 3.555241935483871,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 0.0
+  },
+  {
+   "took": 15.47443962097168,
+   "flood_rate": 246843.36,
+   "cpu": 1.8647999999999998,
+   "vm_busy": 3.4043661125575806,
+   "dh": 0.0,
+   "cookies": 0.0,
+   "qdrop": 0.0,
+   "sockdrop": 541.84
+  }
+ ]
+}
