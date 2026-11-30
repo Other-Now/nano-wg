@@ -91,8 +91,8 @@ Rekey verified against the kernel in both roles: 150 s of pings, 0 lost, 2 hands
 - **"Is it faster than wireguard-go?"** No: 1.54 vs 2.66 Gbit/s here. wireguard-go also uses TUN offload
   (virtio-net header: 64 KB segments in and out of the TUN device). nano-wg still pays one TUN read and one
   TUN write per 1420-byte packet; the profile says that's where the time is.
-- **"Why is kernel WireGuard slower than both?"** On this VM it measured ~1 Gbit/s. I did not profile it and
-  would not generalise; on real hardware the kernel is usually fastest.
+- **"Why is kernel WireGuard slower than both?"** Only on the WSL VM (~1 Gbit/s). On the GitHub runner it
+  did 2.06 vs nano-wg's 1.89. I did not profile the WSL case, so I don't explain it.
 - **"Did the flood-queue redesign help?"** I observed the failure (trace: cookie received, mac2 retries dropped
   in the full queue) and removed that mechanism, but over 5 runs success was 4/5 vs 3/5: within noise. What
   clearly matters is cookies on vs off (0/5).
