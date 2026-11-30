@@ -68,6 +68,12 @@ Kernel WireGuard at 1.06 on this VM is surprising; I did not profile it.
 tunnel interface's TX drop counter exactly (`ip -s link`): when the reader falls behind, the TUN queue
 overflows, and TCP sees loss. Kernel WireGuard and wireguard-go show 0 of both.
 
+**Second machine: the GitHub Actions runner** (Ubuntu 24.04, kernel 6.8, 1 rep, run 46408155858,
+[results/ci/](results/ci/)): wireguard-go 4.84, kernel WireGuard 2.06, nano-wg batched 1.89, unbatched 1.17
+Gbit/s (batching 1.6× there). Kernel WireGuard beats nano-wg on that machine, so its WSL figure looks like a
+quirk of that VM. TUN TX drops again equal TCP retransmits (31 = 31), and the MTU table below reproduces row
+for row.
+
 ### Handshake — [results/handshake.md](results/handshake.md)
 
 | | |
